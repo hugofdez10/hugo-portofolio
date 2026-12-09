@@ -25,7 +25,7 @@ export const copy = {
     availability: "AI & Software Engineer Intern at Alkimiads",
     role: "Software Engineering · AI · Automation · Gipuzkoa AI Hackathon finalist · NASA Space Apps 2026",
     heroBody:
-      "Third-year student at Deusto, passionate about AI and self-directed learning. At Alkimiads I focus on internal tools, AI automation and platform integrations. In summer 2026 I built and delivered two internal apps for Enchanted Parks (USA), now used by about 200 workers.",
+      "Third-year student at Deusto, passionate about AI and self-directed learning. Currently at Alkimiads, developing software and AI automations. In 2026, I developed two internal apps for Enchanted Parks (USA), used by about 200 workers.",
     explore: "See projects",
     contactCta: "Contact",
     download: "CV",
@@ -102,7 +102,7 @@ export const copy = {
     availability: "AI & Software Engineer Intern en Alkimiads",
     role: "Ingeniería de software · IA · Automatización · Finalista del Gipuzkoa AI Hackathon · NASA Space Apps 2026",
     heroBody:
-      "Estudiante de 3.º en Deusto, apasionado por la IA y el aprendizaje autónomo. En Alkimiads me centro en herramientas internas, automatización con IA e integración de plataformas. En verano de 2026 desarrollé y entregué dos apps internas para Enchanted Parks (EE. UU.) que usan unos 200 trabajadores.",
+      "Estudiante de 3.º en Deusto, apasionado por la IA y el aprendizaje autónomo. Actualmente en Alkimiads, desarrollando software y automatizaciones con IA. En 2026 desarrollé dos aplicaciones internas para Enchanted Parks (EE. UU.), utilizadas por unos 200 trabajadores.",
     explore: "Ver proyectos",
     contactCta: "Contacto",
     download: "CV",
