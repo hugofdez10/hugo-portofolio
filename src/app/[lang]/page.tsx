@@ -19,12 +19,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     title:
       lang === "en"
-        ? "Hugo Fernández Díez — Full-stack Developer & Computer Engineering"
-        : "Hugo Fernández Díez — Desarrollo web full-stack e Ingeniería Informática",
+        ? "Hugo Fernández Díez — Software Engineering, AI & Automation"
+        : "Hugo Fernández Díez — Ingeniería de software, IA y automatización",
     description:
       lang === "en"
-        ? "Computer Engineering student at Universidad de Deusto and full-stack web developer. Two internal apps delivered to Enchanted Parks (USA), used by about 200 workers. Top 3 selection for the in-person final of the Gipuzkoa AI Hackathon 2026."
-        : "Estudiante de Ingeniería Informática en la Universidad de Deusto y desarrollador web full-stack. Dos apps internas entregadas a Enchanted Parks (EE. UU.), usadas por unos 200 trabajadores. Top 3 seleccionados para la final presencial del Gipuzkoa AI Hackathon 2026.",
+        ? "Computer Engineering student at Universidad de Deusto and AI & Software Engineer Intern at Alkimiads. Two internal apps delivered to Enchanted Parks (USA), used by about 200 workers. Top 3 selection for the in-person final of the Gipuzkoa AI Hackathon 2026."
+        : "Estudiante de Ingeniería Informática en la Universidad de Deusto y AI & Software Engineer Intern en Alkimiads. Dos apps internas entregadas a Enchanted Parks (EE. UU.), usadas por unos 200 trabajadores. Top 3 seleccionados para la final presencial del Gipuzkoa AI Hackathon 2026.",
     openGraph: {
       locale: lang === "en" ? "en_US" : "es_ES",
       url: `${siteUrl}/${lang}`,
@@ -46,11 +46,14 @@ export default async function LocalePage({ params }: Props) {
         "@type": "CollegeOrUniversity",
         name: "Universidad de Deusto",
       },
+      jobTitle: "AI & Software Engineer Intern",
+      worksFor: { "@type": "Organization", name: "Alkimiads" },
       knowsAbout: [
         "Software Development",
         "Computer Engineering",
         "Web Development",
-        "AI-assisted development",
+        "Artificial Intelligence",
+        "Process Automation",
       ],
     },
     {
