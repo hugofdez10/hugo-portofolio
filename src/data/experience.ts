@@ -8,6 +8,11 @@ export const experience: {
   period: Localized;
 }[] = [
   {
+    title: { en: "AI & Software Engineer Intern", es: "AI & Software Engineer Intern" },
+    place: { en: "Alkimiads · Remote", es: "Alkimiads · En remoto" },
+    period: { en: "Dec 2026 – Present", es: "Dic 2026 – Actualidad" },
+  },
+  {
     title: { en: "App developer", es: "Desarrollador de aplicaciones" },
     place: {
       en: "Enchanted Parks · New York",
